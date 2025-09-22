@@ -13,7 +13,7 @@ app.use(express.json());
 
 
 app.get("/", (req, res) => {
-  res.send("Hello");
+  res.send("Hello check check");
 });
 
 app.listen(process.env.PORT, () => {
